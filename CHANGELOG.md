@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/compliance-framework/plugin-aws-elb-targetgroup-policies/compare/v0.1.2...v0.1.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.23.0 ([#14](https://github.com/compliance-framework/plugin-aws-elb-targetgroup-policies/issues/14)) ([f8de1fc](https://github.com/compliance-framework/plugin-aws-elb-targetgroup-policies/commit/f8de1fc59f7bafd367467112bc052e9db431165a))
+
 ## [0.1.2](https://github.com/compliance-framework/plugin-aws-elb-targetgroup-policies/compare/v0.1.1...v0.1.2) (2026-12-02)
 
 
